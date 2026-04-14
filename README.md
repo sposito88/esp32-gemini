@@ -63,12 +63,22 @@ O Google Search Grounding permite que o modelo busque informações atuais no Go
 
 `gemini-flash-latest` — aponta automaticamente para o modelo Flash mais recente disponível. Na data de publicação deste projeto, resolve para `gemini-3-flash-preview`.
 
+## Onde aplicar este projeto
+
+| Cenário | Descrição |
+|---|---|
+| **Assistente doméstico** | Fixe o ESP32 na parede ou na geladeira — qualquer celular na rede faz perguntas sem instalar nada |
+| **Ponto de informação** | Recepções, oficinas, lojas — cliente escaneia o QR code do IP e tira dúvidas sobre produtos ou serviços |
+| **Automação com contexto** | Base para projetos que combinam sensores (temperatura, umidade) com respostas inteligentes da IA |
+| **Ensino e prototipagem** | Demonstrar integração de hardware com LLMs em aulas de IoT, embarcados ou IA |
+| **Quiosque offline-like** | Ambientes sem acesso fácil a smartphones — o ESP32 serve a interface localmente |
+| **Monitoramento com perguntas** | Acoplado a sensores, o usuário pergunta "como está a temperatura hoje?" e recebe análise contextualizada |
+
 ## Estrutura do projeto
 
 ```
 espIA/
 ├── espIA_sketch/
 │   └── espIA_sketch.ino   # Código principal
-├── README.md
-└── TIKTOK_CAPTION.txt
+└── README.md
 ```
