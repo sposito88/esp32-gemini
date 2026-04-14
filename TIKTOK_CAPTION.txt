@@ -1,0 +1,9 @@
+Coloquei uma IA dentro de um ESP32 por menos de R$30
+
+Um microcontrolador do tamanho de um cartão de crédito rodando o Google Gemini com acesso a internet em tempo real — tudo pelo WiFi de casa, sem computador, sem nuvem própria.
+
+Você acessa pelo celular, faz qualquer pergunta, e ele responde usando o modelo mais novo do Google.
+
+O codigo ta no GitHub (link na bio)
+
+#esp32 #arduino #inteligenciaartificial #gemini #google #embarcados #eletronica #programacao #maker #iot #diy #tecnologia #dev #hardware #microcontrolador
